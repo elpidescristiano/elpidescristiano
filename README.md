@@ -1,141 +1,210 @@
-# Elpides Cristiano
+<!--
+  GitHub Profile README
+  Author: Elpides Cristiano
+  Username: elpidescristiano
+-->
 
-### IT Student | Networking | Linux Systems | Cybersecurity
+<div align="center">
 
-<p align="left">
-  <a href="https://github.com/elpidescristiano">
-    <img src="https://img.shields.io/badge/GitHub-elpidescristiano-181717?style=flat-square&logo=github" alt="GitHub"/>
-  </a>
-  <img src="https://img.shields.io/badge/Location-Angola-555555?style=flat-square" alt="Location"/>
-  <img src="https://img.shields.io/badge/Focus-IT%20Infrastructure-2563EB?style=flat-square" alt="IT Infrastructure"/>
-</p>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:312E81&height=210&section=header&text=Elpides%20Cristiano&fontSize=45&fontColor=FFFFFF&fontAlignY=38&desc=Networking%20%7C%20Linux%20%7C%20Cybersecurity%20%7C%20Development&descAlignY=58&descSize=15" />
 
----
+  <h3>Building knowledge. Exploring technology. Creating solutions.</h3>
 
-## About Me
+  <p>
+    <a href="https://github.com/elpidescristiano">
+      <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+    </a>
+    <img src="https://img.shields.io/badge/IT%20Student-2563EB?style=for-the-badge" />
+    <img src="https://img.shields.io/badge/Angola-7C3AED?style=for-the-badge" />
+  </p>
 
-I am an Informatics student from Angola, interested in building a strong technical foundation in **Computer Networking, Linux Systems Administration, and Cybersecurity**.
-
-I believe in learning through practical experimentation, technical documentation, and continuous improvement.
-
-Currently, I am developing my skills through personal laboratories, networking simulations, Linux environments, and cybersecurity training platforms.
-
-My long-term goal is to become a skilled IT professional capable of designing, managing, securing, and troubleshooting complex technological infrastructures.
+</div>
 
 ---
 
-## Current Focus
+## `01` — About Me
 
-- **Cybersecurity:** Studying Web Application Security and penetration testing fundamentals through PortSwigger Web Security Academy.
-- **Linux Administration:** Working with Arch Linux and Debian Server, exploring system administration and infrastructure management.
-- **Computer Networking:** Practicing Cisco networking, VLANs, trunking, inter-VLAN routing, DHCP, and network infrastructure.
-- **Programming:** Developing Python fundamentals and exploring automation for practical IT tasks.
-- **Infrastructure:** Building and maintaining a personal homelab using Linux servers and Docker.
+Hello! I'm **Elpides Cristiano**, an Informatics student from Angola with a strong interest in technology, infrastructure, and cybersecurity.
+
+I'm continuously developing my technical knowledge through programming, networking laboratories, Linux environments, and hands-on cybersecurity practice.
+
+I enjoy understanding how systems work, exploring different technologies, solving technical challenges, and turning theoretical knowledge into practical experience.
+
+My main areas of interest are:
+
+- Computer Networking & Infrastructure
+- Linux Systems Administration
+- Cybersecurity & Penetration Testing
+- Programming & Automation
+- Database Management
+
+My goal is to build a solid technical foundation and grow into a versatile IT professional.
 
 ---
 
-## Technical Skills & Technologies
-
-### Operating Systems & Infrastructure
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Arch_Linux-1793D1?style=flat-square&logo=arch-linux&logoColor=white" alt="Arch Linux"/>
-  <img src="https://img.shields.io/badge/Debian-A81D33?style=flat-square&logo=debian&logoColor=white" alt="Debian"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"/>
-</p>
+## `02` — Technical Stack
 
 ### Programming & Development
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
-</p>
+<div align="center">
+
+  <img src="https://skillicons.dev/icons?i=python,javascript,bash,mysql&theme=dark" />
+
+</div>
+
+| Technology | Area |
+|:---|:---|
+| Python | Programming and automation fundamentals |
+| JavaScript | Programming and web development |
+| SQL / MySQL | Database querying and management |
+| Bash / Shell | Linux command-line scripting and operations |
+
+### Systems & Infrastructure
+
+<div align="center">
+
+  <img src="https://skillicons.dev/icons?i=linux,debian,docker,git,github,vscode&theme=dark" />
+
+</div>
+
+- Linux environments and system configuration.
+- Debian server administration.
+- Docker and containerization fundamentals.
+- Git and GitHub version control.
+- Development environments and workflow organization.
 
 ### Networking
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Cisco-049FD9?style=flat-square&logo=cisco&logoColor=white" alt="Cisco"/>
-  <img src="https://img.shields.io/badge/Packet_Tracer-1BA0D7?style=flat-square" alt="Cisco Packet Tracer"/>
-</p>
+<div align="center">
 
-**Currently practicing:**
-- VLAN configuration and segmentation.
-- Access and trunk ports.
-- Inter-VLAN routing.
-- DHCP configuration.
-- VTP and DTP fundamentals.
-- Routing and switching concepts.
+  <img src="https://img.shields.io/badge/Cisco-049FD9?style=for-the-badge&logo=cisco&logoColor=white" />
+  <img src="https://img.shields.io/badge/Packet%20Tracer-1BA0D7?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Networking-2563EB?style=for-the-badge&logo=cisco&logoColor=white" />
 
-### Cybersecurity
+</div>
 
-<p align="left">
-  <img src="https://img.shields.io/badge/PortSwigger-FF6633?style=flat-square&logo=portswigger&logoColor=white" alt="PortSwigger"/>
-  <img src="https://img.shields.io/badge/Web_Security-333333?style=flat-square&logo=owasp&logoColor=white" alt="Web Security"/>
-</p>
+Developing practical knowledge in network infrastructure, network architecture, switching, routing, network services, and troubleshooting through Cisco equipment and simulation environments.
 
-**Areas of study:**
+
+### Cybersecurity & Penetration Testing
+
+<div align="center">
+
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" />
+  <img src="https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white" />
+  <img src="https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" />
+  <img src="https://img.shields.io/badge/OWASP%20ZAP-00549E?style=for-the-badge&logo=owasp&logoColor=white" />
+
+</div>
+
+**Areas of Interest:**
+- Network Security & Traffic Analysis.
 - Web Application Security.
-- Vulnerability assessment fundamentals.
-- Linux security.
-- Network security.
-- Penetration testing methodologies.
+- Penetration Testing Methodologies.
+- Vulnerability Assessment.
+- Linux Security.
+- Network Reconnaissance.
+- Security Research & Practical Labs.
 
----
+**Learning Platforms & Security Resources:**
 
-## Practical Environment
+<div align="center">
 
-I maintain a personal homelab to experiment with infrastructure, networking, Linux administration, and security.
+  <a href="https://portswigger.net/web-security">
+    <img src="https://img.shields.io/badge/PortSwigger-Web%20Security%20Academy-FF6633?style=flat-square" />
+  </a>
+  <a href="https://owasp.org/www-project-juice-shop/">
+    <img src="https://img.shields.io/badge/OWASP-Juice%20Shop-000000?style=flat-square&logo=owasp" />
+  </a>
+  <a href="https://github.com/digininja/DVWA">
+    <img src="https://img.shields.io/badge/DVWA-Security%20Lab-333333?style=flat-square" />
+  </a>
+  <a href="https://owasp.org/www-project-web-security-testing-guide/">
+    <img src="https://img.shields.io/badge/OWASP-Web%20Security%20Testing%20Guide-000000?style=flat-square&logo=owasp" />
+  </a>
+  <a href="https://github.com/danielmiessler/SecLists">
+    <img src="https://img.shields.io/badge/SecLists-Wordlists-2563EB?style=flat-square" />
+  </a>
 
-| Environment | Purpose |
+</div>
+
+</div>
+
+
+
+## `03` — Practical Environment & Labs
+
+I believe in learning by doing. My personal technical environment allows me to experiment, test configurations, and understand real-world infrastructure.
+
+| Environment | Technical Activities |
 |:---|:---|
-| Arch Linux | Primary workstation and development environment |
-| Debian Server | Linux server administration |
-| Docker | Containerization and laboratory services |
-| Cisco Equipment | Networking and infrastructure laboratories |
-| Packet Tracer | Network simulation and configuration |
-
-I use these environments to turn theoretical concepts into practical experience.
-
----
-
-## GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=elpidescristiano&show_icons=true&rank_icon=github&theme=github_dark&hide_border=true" height="170" alt="GitHub Statistics"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=elpidescristiano&layout=compact&theme=github_dark&hide_border=true" height="170" alt="Most Used Languages"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=elpidescristiano&theme=github-dark-blue&hide_border=true" alt="GitHub Contribution Streak"/>
-</p>
+| Linux Workstation | System configuration, customization and development |
+| Debian Server | Server administration and service management |
+| Homelab | Infrastructure experimentation and self-hosted services |
+| Cisco Labs | Network infrastructure and configuration |
+| Security Labs | Web security learning and vulnerability testing |
+| Development | Python, JavaScript and database experimentation |
 
 ---
 
-## Professional Direction
+## `04` — Projects & Technical Documentation
 
-I am continuously working towards becoming a well-rounded IT professional, with a strong foundation in:
+I use GitHub to organize my work, maintain configurations, document technical knowledge, and track my development.
 
-- Network Engineering and Infrastructure.
-- Linux Systems Administration.
-- Cybersecurity and Penetration Testing.
-- Programming and Automation.
+Some areas represented in my repositories include:
 
-I value practical knowledge, consistency, technical curiosity, and the discipline required to grow in technology.
+- **Linux Dotfiles:** Personal environment configurations and system customization.
+- **Cybersecurity Knowledge:** Technical notes, research, and security learning resources.
+- **Networking Labs:** Network configurations and infrastructure experimentation.
+- **Programming Projects:** Practical exercises and software development experiments.
+
+I'm continuously working on improving the quality of my documentation and building more complete technical projects.
 
 ---
 
-## Contact
+## `05` — GitHub Analytics
 
-<p align="left">
+<div align="center">
+
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=elpidescristiano&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=7C3AED&rank_icon=github" />
+
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=elpidescristiano&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" />
+
+  <br/>
+
+  <img width="70%" src="https://streak-stats.demolab.com?user=elpidescristiano&hide_border=true&background=0D1117&ring=58A6FF&fire=7C3AED&currStreakLabel=58A6FF&sideLabels=C9D1D9&dates=8B949E" />
+
+</div>
+
+---
+
+## `06` — Beyond the Code
+
+Technology is a continuous learning process.
+
+I value curiosity, discipline, critical thinking, problem-solving, and the willingness to understand how things work beneath the surface.
+
+I'm particularly interested in the intersection between infrastructure, software, and security.
+
+**Always learning. Always building. Always improving.**
+
+---
+
+## `07` — Let's Connect
+
+<div align="center">
+
   <a href="mailto:elpidescristiano@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact_Me-2563EB?style=flat-square&logo=gmail&logoColor=white" alt="Email"/>
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-  <a href="https://github.com/elpidescristiano">
-    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-</p>
 
-<p align="center">
-  <sub>Learning. Building. Securing. Improving.</sub>
-</p>
+  <a href="https://github.com/elpidescristiano">
+    <img src="https://img.shields.io/badge/GitHub-Follow%20My%20Work-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+
+  <br/><br/>
+
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:312E81,50:1D4ED8,100:0F172A&height=100&section=footer" />
+
+</div>
